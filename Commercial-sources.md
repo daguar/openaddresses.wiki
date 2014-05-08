@@ -1,3 +1,3 @@
 ## Sweden
 
-[Postnummerservice](http://www.postnummerservice.se/en/)
+- [Postnummerservice](http://www.postnummerservice.se/en/)
