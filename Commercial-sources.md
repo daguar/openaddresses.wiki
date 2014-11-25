@@ -9,3 +9,7 @@
 ## Switzerland
 
 - [Die Post](http://www.post.ch/post-startseite/post-adress-services-match/post-gis/post-gis-geopost-coordinates)
+
+## Singapore
+
+- [Singapore](https://github.com/openaddresses/openaddresses/issues/197)
