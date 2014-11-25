@@ -13,3 +13,7 @@
 ## Singapore
 
 - [Singapore](https://github.com/openaddresses/openaddresses/issues/197)
+
+## United States
+
+- [Harper County, OK](http://harper.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
