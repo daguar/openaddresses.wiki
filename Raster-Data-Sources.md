@@ -2,4 +2,5 @@
 - [ ] [us-pa-westmoreland](http://www.wcgis.us/gis/)
 - [ ] [us-pa-lycoming](http://lycomap.lyco.org/)
 - [ ] [us-pa-schuylkill](http://www.co.schuylkill.pa.us/)
-- [ ]  [us-pa-butler](http://maps.co.butler.pa.us/)
+- [ ] [us-pa-butler](http://maps.co.butler.pa.us/)
+- [ ] [us-ga-douglas](http://gis.co.douglas.ga.us/) 
