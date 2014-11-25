@@ -13,3 +13,5 @@
 - [ ] [us-pa-clearfield](http://gis.clearfieldco.org/flexviewers/publicmapviewer/?)
 - [ ] [us-pa-cambria](http://gis.co.cambria.pa.us/PublicGIS1)
 - [ ] [us-pa-bucks](https://gisweb.co.bucks.pa.us/apps/floodplainviewer/)
+- [ ] [us-pa-berks](http://www.co.berks.pa.us/Dept/Mapping/Pages/DisclaimerPage.aspx)
+- [ ] [us-pa-adams](http://gis.adamscounty.us/Freeance/Client/PublicKiosk1/index.html?appconfig=Public_Site)
