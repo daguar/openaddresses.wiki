@@ -1,3 +1,1 @@
-- [ ] (us-ca-humboldt_county)[http://humboldtgov.org/276/GIS-Data-Download]
-- [ ]
-- [ ] 
+- [ ] [us-ca-humboldt_county](http://humboldtgov.org/276/GIS-Data-Download)
