@@ -6,6 +6,10 @@
 
 - [Postnummerservice](http://www.postnummerservice.se/en/)
 
+## Scotland
+
+- [Scotland](http://www.onescotlandgazetteer.org.uk/index.php/accessing-the-gazetteer)
+
 ## Switzerland
 
 - [Die Post](http://www.post.ch/post-startseite/post-adress-services-match/post-gis/post-gis-geopost-coordinates)
