@@ -19,3 +19,4 @@
 - [Harper County, OK](http://harper.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
 - [Woodward County, OK](http://woodward.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
 - [Woods County, OK](http://woods.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
+- [Alfalfa County, OK](http://alfalfa.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
