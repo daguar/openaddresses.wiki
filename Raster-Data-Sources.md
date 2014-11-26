@@ -113,3 +113,4 @@
 - [ ] [us-ct-meriden](http://gis.meridenct.gov/meriden/LaunchGIS.aspx#/Documents)
 - [ ] [us-ct-bridgeport](http://gis.cdm.com/BridgeportCT/map.htm)
 - [ ] [us-co-thornton](https://gis.cityofthornton.net/Property/)
+- [ ] [us-co-adams](http://www.gis.co.adams.co.us/imf/imf.jsp?site=AdamsCo)
