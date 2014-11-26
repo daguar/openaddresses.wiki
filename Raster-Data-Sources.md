@@ -1,4 +1,5 @@
 - [ ] [us-fl-levy](http://qpublic6.qpublic.net/qpmap4/map.php?county=fl_levy&layers=parcels+parcel_sales+roads&mapmode%22)
+- [ ] [us-fl-sumter](http://www.sumtergis.com/gis/)
 - [ ] [us-pa-york](http://gis.york-county.org/)
 - [ ] [us-pa-westmoreland](http://www.wcgis.us/gis/)
 - [ ] [us-pa-lycoming](http://lycomap.lyco.org/)
