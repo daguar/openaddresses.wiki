@@ -28,3 +28,4 @@
 - [Lebanon County, PA] (http://www.lebcounty.org/GIS/Pages/Home.aspx)
 - [Weston County, WY] (http://www.westongov.com/_departments/_county_assessor/data_request.asp)
 - [Chester County, PA] (http://www.chesco.org/?nid=1187)
+- [Jasper County, MO] (http://gis.jaspercounty.org/gisdata/layer_inventory.htm)
