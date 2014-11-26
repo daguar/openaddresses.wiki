@@ -67,3 +67,6 @@
 - [ ] [us-wi-rock](http://www.co.rock.wi.us/Rock/RockCoGis/)
 - [ ] [us-wi-marinette](http://webgis.marinettecounty.com/)
 - [ ] [us-wi-chippewa](http://gis.co.chippewa.wi.us/landrecords/research/IMS/default_map.aspx)
+- [ ] [us-ok-rogers](http://mapview-rogers.info/)
+- [ ] [us-ok-norman](http://maps.normanok.gov/index.html)
+- [ ] [us-ok-guthrie](http://guthrie.villagis.net/)
