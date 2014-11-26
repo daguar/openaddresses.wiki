@@ -29,3 +29,4 @@
 - [Weston County, WY] (http://www.westongov.com/_departments/_county_assessor/data_request.asp)
 - [Chester County, PA] (http://www.chesco.org/?nid=1187)
 - [Jasper County, MO] (http://gis.jaspercounty.org/gisdata/layer_inventory.htm)
+- [Centre County, PA] (http://centrecountypa.gov/index.aspx?NID=202)
