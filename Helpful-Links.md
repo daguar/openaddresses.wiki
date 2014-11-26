@@ -1,0 +1,1 @@
+* [US Census Gazetteer](https://www.census.gov/geo/maps-data/data/gazetteer2010.html) - for looking up GEOIDs, lat/lons, and other useful data about US admin areas (counties, cities, subdivisions)
