@@ -1,4 +1,5 @@
 - [ ] [us-fl-baker](http://g2.bakerpa.com/GIS/?GIS)
+- [ ] [us-fl-bradford](http://www.bradfordappraiser.com/GIS/Search_F.asp?GIS)
 - [ ] [us-fl-levy](http://qpublic6.qpublic.net/qpmap4/map.php?county=fl_levy&layers=parcels+parcel_sales+roads&mapmode%22)
 - [ ] [us-fl-sumter](http://www.sumtergis.com/gis/)
 - [ ] [us-pa-york](http://gis.york-county.org/)
