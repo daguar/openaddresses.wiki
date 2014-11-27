@@ -18,6 +18,10 @@
 
 - [Singapore](https://github.com/openaddresses/openaddresses/issues/197)
 
+## Canada
+
+- [Nova Scotia] (http://www.novascotia.ca/snsmr/access/land/land-services-information/ask-data.asp)
+
 ## United States
 
 - [Hernando County, FL](https://www.hernandocountygis-fl.us/CentralGISWebsite/Default.aspx?xml=Addressingdl)
@@ -30,3 +34,14 @@
 - [Chester County, PA] (http://www.chesco.org/?nid=1187)
 - [Jasper County, MO] (http://gis.jaspercounty.org/gisdata/layer_inventory.htm)
 - [Centre County, PA] (http://centrecountypa.gov/index.aspx?NID=202)
+- [LaCrosse County, WI] (http://www.co.la-crosse.wi.us/zoning/land/land.asp)
+- [Kodiak County, AK] (http://www.kodiakak.us/index.aspx?NID=339)
+- [Coweta County, GA] (http://www.coweta.ga.us/index.aspx?page=685)
+- [Cobb County, GA] (http://www.cobbcounty.org/index.php?option=com_content&view=article&id=1125&Itemid=519)
+- [Summit County, CO] (http://www.co.summit.co.us/index.aspx?NID=249)
+- [Otero County, CO] (http://www.oterogov.com/index.php/gis)
+- [Huerfano County, CO] (http://www.huerfano.us/Geographic_Inform_Syste.php)
+- [Custer County, CO] (http://www.custercountygov.com/index.php?pg=maps)
+- [Eagle County, CO] (http://www.eaglecounty.us/GIS/GIS_Data_and_Maps/Digital_GIS_and_KML_Data/)
+- [Maricopa County, AZ] (http://gis.maricopa.gov/HomePage/Application/sales.html)
+- [Flagstaff County, AZ] (http://www.flagstaff.az.gov/index.aspx?nid=1720)
