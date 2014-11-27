@@ -24,6 +24,7 @@
 
 ## United States
 
+- [us-fl-broward](http://www.bcpa.net/InfoBroward.asp) - available for a fee (according to [GIS site](http://gis.broward.org/GISData.htm))
 - [Hernando County, FL](https://www.hernandocountygis-fl.us/CentralGISWebsite/Default.aspx?xml=Addressingdl)
 - [Harper County, OK](http://harper.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
 - [Woodward County, OK](http://woodward.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
