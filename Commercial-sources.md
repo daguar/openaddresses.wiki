@@ -6,10 +6,6 @@
 
 - [Postnummerservice](http://www.postnummerservice.se/en/)
 
-## Scotland
-
-- [Scotland](http://www.onescotlandgazetteer.org.uk/index.php/accessing-the-gazetteer)
-
 ## Switzerland
 
 - [Die Post](http://www.post.ch/post-startseite/post-adress-services-match/post-gis/post-gis-geopost-coordinates)
@@ -47,3 +43,7 @@
 - [Eagle County, CO] (http://www.eaglecounty.us/GIS/GIS_Data_and_Maps/Digital_GIS_and_KML_Data/)
 - [Maricopa County, AZ] (http://gis.maricopa.gov/HomePage/Application/sales.html)
 - [Flagstaff County, AZ] (http://www.flagstaff.az.gov/index.aspx?nid=1720)
+
+## United Kingdom
+
+- [Scotland](http://www.onescotlandgazetteer.org.uk/index.php/accessing-the-gazetteer)
