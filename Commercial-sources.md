@@ -43,6 +43,7 @@
 - [Eagle County, CO] (http://www.eaglecounty.us/GIS/GIS_Data_and_Maps/Digital_GIS_and_KML_Data/)
 - [Maricopa County, AZ] (http://gis.maricopa.gov/HomePage/Application/sales.html)
 - [Flagstaff County, AZ] (http://www.flagstaff.az.gov/index.aspx?nid=1720)
+- [City of Fairfax, VA] (http://www.fairfaxva.gov/government/information-technology/geographic-information-system)
 
 ## United Kingdom
 
