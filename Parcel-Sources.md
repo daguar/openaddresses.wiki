@@ -5,6 +5,7 @@
 
 ### Existing open parcel resources
 
+* [Federal parcels](http://www.geocommunicator.gov/GeoComm/lsis_home/home/)
 * OKFdn has a list of US cities with open parcel data: http://us-city.census.okfn.org/dataset/parcels
 
 #### Checked but not very promising: 
