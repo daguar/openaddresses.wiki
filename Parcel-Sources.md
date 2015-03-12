@@ -4,5 +4,6 @@
 - [ ] [us-de](http://firstmap.gis.delaware.gov/arcgis/rest/services/PlanningCadastre/DE_Parcels/MapServer) (Kent, New Castle, Sussex Counties)
 
 
-== Existing open parcel resource == 
+## Existing open parcel resource
+
 * OKFdn has a list of US cities with open parcel data: http://us-city.census.okfn.org/dataset/parcels
