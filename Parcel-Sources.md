@@ -7,3 +7,4 @@
 ## Existing open parcel resource
 
 * OKFdn has a list of US cities with open parcel data: http://us-city.census.okfn.org/dataset/parcels
+* Fairview Industries has a [map of parcel data](http://fairview-industries.com/page7/page7.html) but iandees [reports](https://github.com/openaddresses/machine/issues/77#issuecomment-77898280) on 2015/03/09 that many of the URLs 404
