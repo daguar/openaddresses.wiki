@@ -22,7 +22,7 @@
 
 - [us-fl-broward](http://www.bcpa.net/InfoBroward.asp) - available for a fee (according to [GIS site](http://gis.broward.org/GISData.htm))
 - [us-fl-desoto](http://www.desotopa.com/Download_Data.asp) - $75 password protected .zip
-- [Hernando County, FL](https://www.hernandocountygis-fl.us/CentralGISWebsite/Default.aspx?xml=Addressingdl)
+- [Hernando County, FL](https://www.hernandocountygis-fl.us/CentralGISWebsite/Default.aspx?xml=Addressingdl) - $30 fee
 - [Harper County, OK](http://harper.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
 - [Woodward County, OK](http://woodward.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
 - [Woods County, OK](http://woods.oklahoma.usassessor.com/Shared/base/AA/Error.php?errorCode=-4)
